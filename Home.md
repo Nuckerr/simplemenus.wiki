@@ -29,3 +29,16 @@ Should be fairly self-explanatory (EXAMPLES COMING SOON)
 
 ## Adventure
 ***If your plugin is running on paper and version 1.16 or above, you can use the built in adventure support. Simply change the artifact to `SimpleMenus-adventure`. This will not run on servers running below 1.16 and not on paper.***
+
+## Example code:
+
+```java
+Menu menu = new Menu(3 /* The amount of rows on the menu (slots / 9)*/, "&0Title" /* Title, supports color codes. Place component here if using adventure */, true /* Cancel clicks or not (leave blank for default: true) */
+menu.addItem(new ItemStack(Material.GRASS)); // Adds it to the next available slot
+menu.addButton(new Button(new ItemStack(Material.DIRT)) {
+    @Override
+    public void onClick(InventoryClickEvent event) {
+        System.out.println("Button clicked");
+    }
+}
+```
