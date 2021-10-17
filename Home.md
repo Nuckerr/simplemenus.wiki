@@ -27,5 +27,5 @@ Next add the dependency under the `dependencies` tag:
 Should be fairly self-explanatory (EXAMPLES COMING SOON)
 
 
-### Adventure
+## Adventure
 ***If your plugin is running on paper and version 1.16 or above, you can use the built in adventure support. Simply change the artifact to `SimpleMenus-adventure`. This will not run on servers running below 1.16 and not on paper.***
