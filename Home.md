@@ -7,24 +7,35 @@ First of all we have to add the dependency. There are a couple ways of doing thi
 ### Maven:
 First of all add the `nRepo` to your maven repositories. To do this add the following to your pom under the `repositories` tag.
 ```xml
-        <repository>
-            <id>nRepo</id>
-            <url>https://mvn.nucker.me</url>
-        </repository>
+<repository>
+  <id>nRepo-releases</id>
+  <name>nRepo</name>
+  <url>https://mvn.nucker.me/releases</url>
+</repository>
 ```
 
 Next add the dependency under the `dependencies` tag:
 **Replace [VERSION] with the tag from the [latest release](https://github.com/Nuckerr/simplemenus/releases/latest)
 ```xml
-        <dependency>
-            <groupId>wtf.nucker</groupId>
-            <artifactId>SimpleMenus-spigot</artifactId>
-            <version>[VERSION]</version>
-        </dependency>
+ <dependency>
+  <groupId>wtf.nucker</groupId>
+  <artifactId>SimpleMenus-spigot</artifactId>
+  <version>[VERSION]</version>
+</dependency>
 ```
 
 ### Gradle
-Should be fairly self-explanatory (EXAMPLES COMING SOON)
+Should be fairly self-explanatory
+
+```gradle
+maven {
+    url = uri("https://mvn.nucker.me/releases")
+}
+```
+
+```gradle
+implementation("wtf.nucker:SimpleMenus-spigot:[VERSION]")
+```
 
 
 ## Adventure
