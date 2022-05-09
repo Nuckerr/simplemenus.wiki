@@ -27,13 +27,13 @@ Next add the dependency under the `dependencies` tag:
 ### Gradle
 Should be fairly self-explanatory
 
-```gradle
+```kts
 maven {
-    url = uri("https://mvn.nucker.me/releases")
+    maven("https://mvn.nucker.me/releases")
 }
 ```
 
-```gradle
+```kts
 implementation("wtf.nucker:SimpleMenus-spigot:[VERSION]")
 ```
 
